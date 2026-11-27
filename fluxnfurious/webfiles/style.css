@@ -1,0 +1,1140 @@
+/* =====================================================
+   FLUX 'N' FURIOUS
+   DASHBOARD STYLES
+===================================================== */
+
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body {
+
+    background: #080f22;
+
+    color: #ffffff;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+}
+
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.container {
+
+    display: flex;
+
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.sidebar {
+
+    width: 290px;
+
+    min-height: 100vh;
+
+    background: #111c38;
+
+    border-right: 1px solid #263b64;
+
+    padding: 35px 32px;
+}
+
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.brand {
+
+    margin-bottom: 55px;
+}
+
+
+.brand-name {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    color: #ff7626;
+
+    font-size: 27px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+}
+
+
+.brand-name i {
+
+    font-size: 30px;
+
+    margin-top: 2px;
+}
+
+
+/* =====================================================
+   SYSTEM ACTIVE
+===================================================== */
+
+.system-status {
+
+    margin-top: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    color: #00d890;
+
+    font-size: 15px;
+
+    font-weight: 500;
+}
+
+
+.status-dot {
+
+    width: 10px;
+
+    height: 10px;
+
+    background: #00d890;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 10px #00d890;
+
+    animation: pulse 1.5s infinite;
+}
+
+
+/* =====================================================
+   MENU
+===================================================== */
+
+.menu {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+.menu-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 17px 18px;
+
+    color: #e4ebf8;
+
+    text-decoration: none;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+
+.menu-item i {
+
+    width: 20px;
+
+    text-align: center;
+}
+
+
+.menu-item:hover {
+
+    background: #1b2a4c;
+}
+
+
+.menu-item.active {
+
+    background: #ff7626;
+
+    color: white;
+
+    box-shadow:
+        0 8px 20px rgba(255, 118, 38, 0.18);
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.main-content {
+
+    flex: 1;
+
+    padding: 55px 45px;
+
+    max-width: 1700px;
+
+    width: 100%;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 40px;
+}
+
+
+.header h1 {
+
+    font-size: 54px;
+
+    font-weight: 900;
+
+    font-style: italic;
+
+    color: #ffffff;
+
+    text-shadow:
+        4px 4px 0 #ff6a00;
+}
+
+
+.header p {
+
+    margin-top: 8px;
+
+    color: #8fa8cc;
+
+    font-size: 17px;
+}
+
+
+/* =====================================================
+   CLOCK
+===================================================== */
+
+.clock {
+
+    text-align: right;
+}
+
+
+#time {
+
+    color: #ff7626;
+
+    font-size: 36px;
+
+    font-weight: 500;
+}
+
+
+#date {
+
+    margin-top: 5px;
+
+    color: #8fa8cc;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   LIVE MONITORING HEADER
+===================================================== */
+
+.section-header {
+
+    margin-bottom: 18px;
+}
+
+
+.section-header h2 {
+
+    font-size: 20px;
+}
+
+
+.section-header h2 i {
+
+    color: #ff7626;
+
+    margin-right: 8px;
+}
+
+
+.section-header p {
+
+    margin-top: 5px;
+
+    color: #7085a8;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   SENSOR GRID
+===================================================== */
+
+.sensor-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    width: 100%;
+}
+
+
+/* =====================================================
+   SENSOR CARD
+===================================================== */
+
+.sensor-card {
+
+    background: #111d3a;
+
+    border: 1px solid #263d67;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    transition: 0.25s;
+}
+
+
+.sensor-card:hover {
+
+    transform: translateY(-3px);
+
+    border-color: #ff7626;
+}
+
+
+/* =====================================================
+   SENSOR TOP
+===================================================== */
+
+.sensor-top {
+
+    display: flex;
+
+    justify-content: space-between;
+}
+
+
+.sensor-icon {
+
+    color: #ff7626;
+
+    font-size: 31px;
+
+    margin-bottom: 15px;
+}
+
+
+.sensor-card h3 {
+
+    font-size: 20px;
+}
+
+
+.sensor-card span {
+
+    color: #7791b8;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   SENSOR STATUS
+===================================================== */
+
+.sensor-status {
+
+    color: #00d890 !important;
+
+    font-size: 12px !important;
+
+    font-weight: 700;
+
+    margin-top: 5px;
+}
+
+
+/* =====================================================
+   SENSOR CIRCULAR GAUGE
+===================================================== */
+
+.sensor-gauge {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-top: 25px;
+
+    margin-bottom: 20px;
+}
+
+
+.gauge-circle {
+
+    width: 165px;
+
+    height: 165px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+    background:
+        conic-gradient(
+            #00d890 0deg,
+            #00d890 120deg,
+            #24385f 120deg,
+            #24385f 360deg
+        );
+
+    transform: rotate(-90deg);
+
+    box-shadow:
+        0 0 25px rgba(0, 216, 144, 0.08);
+}
+
+
+/* INNER DARK CIRCLE */
+
+.gauge-circle::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 135px;
+
+    height: 135px;
+
+    border-radius: 50%;
+
+    background: #111d3a;
+}
+
+
+/* CONTENT INSIDE GAUGE */
+
+.gauge-inner {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transform: rotate(90deg);
+}
+
+
+/* MAIN VALUE */
+
+.gauge-inner strong {
+
+    color: #ffb05e;
+
+    font-size: 32px;
+
+    font-weight: 500;
+
+    line-height: 1;
+}
+
+
+/* UNIT */
+
+.gauge-inner small {
+
+    margin-top: 6px;
+
+    color: #8fa8cc;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+
+/* =====================================================
+   DIFFERENT GAUGE STARTING VALUES
+===================================================== */
+
+/* PM2.5 */
+
+.pm25-gauge {
+
+    background:
+        conic-gradient(
+            #00d890 0deg,
+            #00d890 105deg,
+            #24385f 105deg,
+            #24385f 360deg
+        );
+}
+
+
+/* VOC */
+
+.voc-gauge {
+
+    background:
+        conic-gradient(
+            #00d890 0deg,
+            #00d890 135deg,
+            #24385f 135deg,
+            #24385f 360deg
+        );
+}
+
+
+/* TEMPERATURE */
+
+.temperature-gauge {
+
+    background:
+        conic-gradient(
+            #00d890 0deg,
+            #00d890 115deg,
+            #24385f 115deg,
+            #24385f 360deg
+        );
+}
+
+
+/* =====================================================
+   HUMIDITY
+===================================================== */
+
+.humidity {
+
+    margin-top: 8px;
+
+    color: #00d890;
+}
+
+
+.humidity strong {
+
+    color: #00d890;
+}
+
+
+/* =====================================================
+   SENSOR FOOTER
+===================================================== */
+
+.sensor-footer {
+
+    margin-top: 20px;
+
+    color: #00d890;
+
+    font-size: 13px;
+}
+
+
+.sensor-footer i {
+
+    margin-right: 6px;
+}
+
+
+/* =====================================================
+   OVERVIEW GRID
+===================================================== */
+
+.overview-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    margin-top: 25px;
+
+    width: 100%;
+}
+
+
+/* =====================================================
+   OVERVIEW CARD
+===================================================== */
+
+.overview-card {
+
+    background: #111d3a;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    min-width: 0;
+}
+
+
+/* =====================================================
+   OVERVIEW TITLE
+===================================================== */
+
+.overview-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #8ca6ca;
+
+    font-size: 14px;
+
+    font-weight: 700;
+}
+
+
+.overview-title i {
+
+    color: #ff7626;
+
+    font-size: 18px;
+}
+
+
+/* =====================================================
+   AIR QUALITY
+===================================================== */
+
+.air-quality {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 22px;
+}
+
+
+.quality-circle {
+
+    width: 60px;
+
+    height: 60px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border: 2px solid #00d890;
+
+    border-radius: 50%;
+
+    color: #00d890;
+
+    font-size: 22px;
+
+    flex-shrink: 0;
+}
+
+
+.air-quality h2 {
+
+    color: #00d890;
+
+    font-size: 28px;
+}
+
+
+.air-quality p {
+
+    color: #7186a8;
+
+    font-size: 12px;
+
+    margin-top: 4px;
+}
+
+
+/* =====================================================
+   EXHAUST SYSTEM
+===================================================== */
+
+.exhaust-status {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+
+.fan-icon {
+
+    color: #00d890;
+
+    font-size: 42px;
+
+    animation:
+        fan-spin 2s linear infinite;
+
+    flex-shrink: 0;
+}
+
+
+.exhaust-status h2 {
+
+    color: #00d890;
+
+    font-size: 28px;
+}
+
+
+.exhaust-status p {
+
+    color: #a5b5cc;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    margin-top: 5px;
+}
+
+
+/* =====================================================
+   SYSTEM INFO
+===================================================== */
+
+.system-info {
+
+    margin-top: 15px;
+}
+
+
+.system-info div {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 9px 0;
+
+    border-bottom:
+        1px solid #253553;
+}
+
+
+.system-info span {
+
+    color: #a5b5cc;
+
+    font-size: 13px;
+}
+
+
+.system-info strong {
+
+    color: #00d890;
+
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   RECENT ALERTS
+   FULL WIDTH
+===================================================== */
+
+.recent-alerts-card {
+
+    grid-column: 1 / -1;
+
+    width: 100%;
+}
+
+
+/* =====================================================
+   RECENT ALERTS CONTENT
+===================================================== */
+
+.recent-alerts {
+
+    margin-top: 15px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+.alert-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 12px 15px;
+
+    background: #0d1730;
+
+    border: 1px solid #253858;
+
+    border-radius: 10px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    min-width: 0;
+}
+
+
+.alert-item i {
+
+    color: #00d890;
+
+    font-size: 13px;
+
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+@keyframes pulse {
+
+    0% {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+
+    50% {
+
+        opacity: 0.4;
+
+        transform:
+            scale(0.8);
+    }
+
+    100% {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+}
+
+
+@keyframes fan-spin {
+
+    from {
+
+        transform:
+            rotate(0deg);
+    }
+
+    to {
+
+        transform:
+            rotate(360deg);
+    }
+}
+
+
+/* =====================================================
+   RESPONSIVE - TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+
+        width: 230px;
+    }
+
+
+    .main-content {
+
+        padding:
+            45px 30px;
+    }
+
+
+    /* Keep three overview cards together */
+
+    .overview-grid {
+
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 18px;
+    }
+
+
+    /* Sensor cards become two columns */
+
+    .sensor-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 18px;
+    }
+
+
+    .header h1 {
+
+        font-size: 40px;
+    }
+
+
+    #time {
+
+        font-size: 30px;
+    }
+}
+
+
+/* =====================================================
+   RESPONSIVE - SMALL TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .overview-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    /*
+       Recent Alerts remains full width
+    */
+
+    .recent-alerts-card {
+
+        grid-column:
+            1 / -1;
+    }
+
+
+    .recent-alerts {
+
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+}
+
+
+/* =====================================================
+   RESPONSIVE - MOBILE
+===================================================== */
+
+@media (max-width: 750px) {
+
+    .container {
+
+        flex-direction: column;
+    }
+
+
+    .sidebar {
+
+        width: 100%;
+
+        min-height: auto;
+    }
+
+
+    .main-content {
+
+        padding:
+            30px 20px;
+    }
+
+
+    .header {
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+
+    .clock {
+
+        text-align: left;
+    }
+
+
+    .header h1 {
+
+        font-size: 35px;
+    }
+
+
+    .sensor-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .overview-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    /*
+       Recent Alerts becomes one
+       full-width card
+    */
+
+    .recent-alerts-card {
+
+        grid-column: 1;
+    }
+
+
+    .recent-alerts {
+
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================================
+   VERY SMALL MOBILE
+===================================================== */
+
+@media (max-width: 500px) {
+
+    .header h1 {
+
+        font-size: 30px;
+    }
+
+
+    #time {
+
+        font-size: 26px;
+    }
+
+
+    .sensor-card {
+
+        padding: 22px;
+    }
+
+
+    .overview-card {
+
+        padding: 22px;
+    }
+
+
+    .air-quality {
+
+        align-items: flex-start;
+    }
+
+
+    .exhaust-status {
+
+        align-items: flex-start;
+    }
+}
+
