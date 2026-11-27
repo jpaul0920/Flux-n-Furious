@@ -1,4 +1,4 @@
-==========================================HARDWARE SETUP INSTRUCTIONS===========================================
+========HARDWARE SETUP INSTRUCTIONS========
 
 The following steps describe the assembly, wiring, and powering-on procedure of the system using the custom-designed PCB.
 
@@ -47,7 +47,7 @@ After successful initialization:
 5. Test the system's Power-Down sleep mode.
 6. Confirm that the ESP-01S can wake the Arduino through the external interrupt pin (D2).
 
-==========================================WEB INTERFACE GUIDE===========================================
+========WEB INTERFACE GUIDE========
 The Flux 'n' Furious – Automated IoT Workstation Guard web interface allows users to monitor environmental conditions around the workstation, manage the operating modes of the device, perform sensor tests, control the buzzer, and review recorded monitoring data.
 
 The website communicates with the ESP-01S, which acts as the bridge between the web server and the Arduino Pro Mini. Device status is refreshed approximately every two seconds.
