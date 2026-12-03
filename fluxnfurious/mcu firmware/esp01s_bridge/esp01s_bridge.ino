@@ -79,7 +79,7 @@ bool postLog(String f[]) {
 
 void pulseWake() {
   digitalWrite(WAKE_PIN, LOW);
-  delay(300);
+  delay(50);
   digitalWrite(WAKE_PIN, HIGH);
 }
 
